@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reelease</string>
+
+    <string name="action_continue">Continue</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+
+    <string name="language_title">Language</string>
+    <string name="language_fr">Français</string>
+    <string name="language_en">English</string>
+    <string name="language_de">Deutsch</string>
+
+    <string name="welcome_start">Get started</string>
+
+    <string name="apps_title">What should disappear?</string>
+    <string name="app_instagram">Instagram</string>
+    <string name="app_youtube">YouTube</string>
+    <string name="app_tiktok">TikTok</string>
+    <string name="app_snapchat">Snapchat</string>
+    <string name="app_facebook">Facebook</string>
+    <string name="app_state_selected">Selected</string>
+    <string name="app_state_unselected">Not selected</string>
+    <string name="app_state_missing">Not installed</string>
+
+    <string name="permission_title">Turn on Reelease in Accessibility</string>
+    <string name="permission_step_1">Tap Installed apps</string>
+    <string name="permission_step_2">Tap Reelease</string>
+    <string name="permission_step_3">Turn on the switch</string>
+    <string name="permission_open">Open settings</string>
+
+    <plurals name="streak_days">
+        <item quantity="one">%d day without Reels</item>
+        <item quantity="other">%d days without Reels</item>
+    </plurals>
+    <plurals name="home_longest">
+        <item quantity="one">Your longest streak: %d day</item>
+        <item quantity="other">Your longest streak: %d days</item>
+    </plurals>
+    <string name="home_paused">Back on in %1$s</string>
+    <string name="home_paused_clock">%1$d:%2$02d</string>
+    <string name="home_time_saved">of time saved</string>
+    <plurals name="home_reels_passed">
+        <item quantity="one">Reel let go</item>
+        <item quantity="other">Reels let go</item>
+    </plurals>
+    <string name="home_week">Attempts this week</string>
+    <string name="home_service_off">Protection is off</string>
+    <string name="home_service_on">Turn back on</string>
+    <string name="home_hours">By hour, last 30 days</string>
+    <string name="home_hour_label">%d:00</string>
+    <string name="home_hours_peak">Mostly around %d:00</string>
+    <string name="home_apps">By app, last 30 days</string>
+    <string name="home_app_changed">%1$s has changed: blocking may stop working.</string>
+    <string name="home_app_changed_ok">OK</string>
+    <string-array name="week_initials">
+        <item>M</item>
+        <item>T</item>
+        <item>W</item>
+        <item>T</item>
+        <item>F</item>
+        <item>S</item>
+        <item>S</item>
+    </string-array>
+
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d h %2$02d</string>
+    <string name="duration_one_hour">1 h</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_general">General</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_pause">Pause protection</string>
+
+    <string name="instagram_reels_tab">Reels tab</string>
+    <string name="instagram_explore">Explore</string>
+    <string name="instagram_feed_reels">Reels in the feed</string>
+    <string name="instagram_feed_section">Home feed</string>
+    <string name="instagram_feed_all">Whole feed</string>
+    <string name="instagram_feed_videos">Videos only</string>
+    <string name="instagram_dm_section">Reels sent in messages</string>
+    <string name="instagram_dm_single">Just that one</string>
+    <string name="instagram_dm_block">Block</string>
+
+    <string name="block_ordinal">{0,selectordinal, one{st} two{nd} few{rd} other{th}}</string>
+    <string name="block_count">The ^1 one you let go</string>
+    <string name="overlay_resume">Resume</string>
+    <string-array name="overlay_quotes">
+        <item>Ten minutes is a few pages of a book.</item>
+        <item>You could spend this time outside.</item>
+        <item>The next Reel won’t be better than the last one.</item>
+        <item>You didn’t miss anything. Really.</item>
+        <item>Breathe. Put the phone down for a minute.</item>
+        <item>With this time, you could have walked a kilometre.</item>
+        <item>Boredom is where ideas show up.</item>
+        <item>Did you open the app for something specific?</item>
+        <item>Call someone you love instead.</item>
+        <item>Your brain will thank you tonight.</item>
+    </string-array>
+
+    <string name="pause_sure_title">Are you sure?</string>
+    <plurals name="pause_sure_body">
+        <item quantity="one">You’ve held on for %d day.</item>
+        <item quantity="other">You’ve held on for %d days.</item>
+    </plurals>
+    <string name="pause_sure_keep">No, keep it</string>
+    <string name="pause_sure_disable">Yes, turn it off</string>
+    <string name="pause_why_title">Why?</string>
+    <string name="pause_why_hint">Write your real reason</string>
+    <string name="pause_why_counter">%1$d / %2$d</string>
+    <string name="pause_duration_title">How long?</string>
+    <plurals name="pause_duration_reels">
+        <item quantity="one">≈ %d Reels</item>
+        <item quantity="other">≈ %d Reels</item>
+    </plurals>
+    <string name="pause_last_title">Last chance</string>
+    <string name="pause_last_quote">“%1$s”</string>
+    <plurals name="pause_last_body">
+        <item quantity="one">In %d minute, you’ll still be scrolling.</item>
+        <item quantity="other">In %d minutes, you’ll still be scrolling.</item>
+    </plurals>
+    <string name="pause_last_keep">Keep protection on</string>
+    <string name="pause_last_hold">Hold 5 s to turn off</string>
+    <string name="pause_last_done">Protection off</string>
+    <string name="auth_title">Confirm it’s you</string>
+    <string name="auth_subtitle">To pause protection</string>
+
+    <string name="notify_ask_title">Want a heads-up?</string>
+    <string name="notify_ask_body">A notification will tell you when protection is back.</string>
+    <string name="notify_ask_allow">Allow</string>
+    <string name="notify_ask_later">Not now</string>
+    <string name="notify_channel">Protection</string>
+    <string name="notify_back">Protection is back on</string>
+    <string name="notify_app_changed_title">%1$s has changed</string>
+    <string name="notify_app_changed_body">Reelease no longer recognizes its screens since its last update. Blocking may stop working.</string>
+    <string name="notify_service_off_body">Android turned Reelease off. Tap to turn it back on in Accessibility.</string>
+    <string name="notify_service_stalled_body">Reelease is turned on but no longer running. Tap, then turn Reelease off and on again in Accessibility.</string>
+
+    <string name="service_description">Reelease hides short videos in Instagram, YouTube, TikTok, Snapchat and Facebook. It only reads the layout of those apps’ screens, never your messages, and nothing leaves your phone.</string>
+
+    <string name="widget_streak_description">Your streak</string>
+    <string name="widget_saved_description">Time saved</string>
+    <string name="widget_summary_description">Streak and Reels let go</string>
+    <string name="widget_week_description">Attempts this week</string>
+    <plurals name="widget_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="widget_saved">saved</string>
+    <plurals name="widget_passed">
+        <item quantity="one">%1$s let go</item>
+        <item quantity="other">%1$s let go</item>
+    </plurals>
+    <string name="widget_week">This week</string>
+</resources>

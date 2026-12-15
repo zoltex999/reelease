@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reelease</string>
+
+    <string name="action_continue">Continuer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_back">Retour</string>
+
+    <string name="language_title">Langue</string>
+    <string name="language_fr">Français</string>
+    <string name="language_en">English</string>
+    <string name="language_de">Deutsch</string>
+
+    <string name="welcome_start">Commencer</string>
+
+    <string name="apps_title">Qu’est-ce qu’on fait disparaître ?</string>
+    <string name="app_instagram">Instagram</string>
+    <string name="app_youtube">YouTube</string>
+    <string name="app_tiktok">TikTok</string>
+    <string name="app_snapchat">Snapchat</string>
+    <string name="app_facebook">Facebook</string>
+    <string name="app_state_selected">Sélectionnée</string>
+    <string name="app_state_unselected">Non sélectionnée</string>
+    <string name="app_state_missing">Pas installée</string>
+
+    <string name="permission_title">Active Reelease dans Accessibilité</string>
+    <string name="permission_step_1">Touche Applications installées</string>
+    <string name="permission_step_2">Touche Reelease</string>
+    <string name="permission_step_3">Active l’interrupteur</string>
+    <string name="permission_open">Ouvrir les réglages</string>
+
+    <plurals name="streak_days">
+        <item quantity="one">%d jour sans Reels</item>
+        <item quantity="many">%d jours sans Reels</item>
+        <item quantity="other">%d jours sans Reels</item>
+    </plurals>
+    <plurals name="home_longest">
+        <item quantity="one">Ta plus longue série : %d jour</item>
+        <item quantity="many">Ta plus longue série : %d jours</item>
+        <item quantity="other">Ta plus longue série : %d jours</item>
+    </plurals>
+    <string name="home_paused">Reprise dans %1$s</string>
+    <string name="home_paused_clock">%1$d:%2$02d</string>
+    <string name="home_time_saved">de temps gagné</string>
+    <plurals name="home_reels_passed">
+        <item quantity="one">Reel laissé passer</item>
+        <item quantity="many">Reels laissés passer</item>
+        <item quantity="other">Reels laissés passer</item>
+    </plurals>
+    <string name="home_week">Tentatives cette semaine</string>
+    <string name="home_service_off">La protection est coupée</string>
+    <string name="home_service_on">Réactiver</string>
+    <string name="home_hours">Par heure, sur 30 jours</string>
+    <string name="home_hour_label">%d h</string>
+    <string name="home_hours_peak">Surtout vers %d h</string>
+    <string name="home_apps">Par app, sur 30 jours</string>
+    <string name="home_app_changed">%1$s a changé : le blocage peut ne plus marcher.</string>
+    <string name="home_app_changed_ok">OK</string>
+    <string-array name="week_initials">
+        <item>L</item>
+        <item>M</item>
+        <item>M</item>
+        <item>J</item>
+        <item>V</item>
+        <item>S</item>
+        <item>D</item>
+    </string-array>
+
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d h %2$02d</string>
+    <string name="duration_one_hour">1 h</string>
+
+    <string name="settings_title">Réglages</string>
+    <string name="settings_general">Général</string>
+    <string name="settings_language">Langue</string>
+    <string name="settings_pause">Mettre la protection en pause</string>
+
+    <string name="instagram_reels_tab">Onglet Reels</string>
+    <string name="instagram_explore">Explorer</string>
+    <string name="instagram_feed_reels">Reels dans le feed</string>
+    <string name="instagram_feed_section">Fil d’accueil</string>
+    <string name="instagram_feed_all">Tout le fil</string>
+    <string name="instagram_feed_videos">Vidéos seulement</string>
+    <string name="instagram_dm_section">Reels reçus en message</string>
+    <string name="instagram_dm_single">Celui-là seulement</string>
+    <string name="instagram_dm_block">Bloquer</string>
+
+    <string name="block_ordinal">{0,selectordinal, one{er} other{e}}</string>
+    <string name="block_count">Le ^1 que tu laisses passer</string>
+    <string name="overlay_resume">Reprendre</string>
+    <string-array name="overlay_quotes">
+        <item>Dix minutes, c’est quelques pages d’un livre.</item>
+        <item>Ce temps-là, tu peux le passer dehors.</item>
+        <item>Le prochain Reel ne sera pas meilleur que le précédent.</item>
+        <item>Tu n’as rien raté. Vraiment.</item>
+        <item>Respire. Pose le téléphone une minute.</item>
+        <item>Avec ce temps, tu aurais pu marcher un kilomètre.</item>
+        <item>C’est dans l’ennui que les idées arrivent.</item>
+        <item>Tu as ouvert l’app pour quelque chose de précis ?</item>
+        <item>Appelle quelqu’un que tu aimes à la place.</item>
+        <item>Ton cerveau te remerciera ce soir.</item>
+    </string-array>
+
+    <string name="pause_sure_title">Tu es sûr ?</string>
+    <plurals name="pause_sure_body">
+        <item quantity="one">Ça fait %d jour que tu tiens.</item>
+        <item quantity="many">Ça fait %d jours que tu tiens.</item>
+        <item quantity="other">Ça fait %d jours que tu tiens.</item>
+    </plurals>
+    <string name="pause_sure_keep">Non, je garde</string>
+    <string name="pause_sure_disable">Oui, désactiver</string>
+    <string name="pause_why_title">Pourquoi ?</string>
+    <string name="pause_why_hint">Écris ta vraie raison</string>
+    <string name="pause_why_counter">%1$d / %2$d</string>
+    <string name="pause_duration_title">Combien de temps ?</string>
+    <plurals name="pause_duration_reels">
+        <item quantity="one">≈ %d Reels</item>
+        <item quantity="many">≈ %d Reels</item>
+        <item quantity="other">≈ %d Reels</item>
+    </plurals>
+    <string name="pause_last_title">Dernière chance</string>
+    <string name="pause_last_quote">« %1$s »</string>
+    <plurals name="pause_last_body">
+        <item quantity="one">Dans %d minute, tu seras encore en train de scroller.</item>
+        <item quantity="many">Dans %d minutes, tu seras encore en train de scroller.</item>
+        <item quantity="other">Dans %d minutes, tu seras encore en train de scroller.</item>
+    </plurals>
+    <string name="pause_last_keep">Je garde la protection</string>
+    <string name="pause_last_hold">Maintenir 5 s pour désactiver</string>
+    <string name="pause_last_done">Protection désactivée</string>
+    <string name="auth_title">Confirme que c’est toi</string>
+    <string name="auth_subtitle">Pour mettre la protection en pause</string>
+
+    <string name="notify_ask_title">On te prévient au retour ?</string>
+    <string name="notify_ask_body">Une notification te dira quand la protection revient.</string>
+    <string name="notify_ask_allow">Autoriser</string>
+    <string name="notify_ask_later">Plus tard</string>
+    <string name="notify_channel">Protection</string>
+    <string name="notify_back">Protection réactivée</string>
+    <string name="notify_app_changed_title">%1$s a changé</string>
+    <string name="notify_app_changed_body">Reelease ne reconnaît plus ses écrans depuis sa dernière mise à jour. Le blocage peut ne plus marcher.</string>
+    <string name="notify_service_off_body">Android a coupé Reelease. Touche pour le réactiver dans Accessibilité.</string>
+    <string name="notify_service_stalled_body">Reelease est activé mais ne tourne plus. Touche, puis désactive et réactive Reelease dans Accessibilité.</string>
+
+    <string name="service_description">Reelease cache les vidéos courtes d’Instagram, YouTube, TikTok, Snapchat et Facebook. Il lit seulement la structure des écrans de ces apps, jamais tes messages, et rien ne quitte ton téléphone.</string>
+
+    <string name="widget_streak_description">Ta série</string>
+    <string name="widget_saved_description">Temps gagné</string>
+    <string name="widget_summary_description">Série et Reels laissés passer</string>
+    <string name="widget_week_description">Tentatives de la semaine</string>
+    <plurals name="widget_days">
+        <item quantity="one">%d jour</item>
+        <item quantity="many">%d jours</item>
+        <item quantity="other">%d jours</item>
+    </plurals>
+    <string name="widget_saved">gagnées</string>
+    <plurals name="widget_passed">
+        <item quantity="one">%1$s laissé passer</item>
+        <item quantity="many">%1$s laissés passer</item>
+        <item quantity="other">%1$s laissés passer</item>
+    </plurals>
+    <string name="widget_week">Cette semaine</string>
+</resources>

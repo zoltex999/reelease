@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#262624</color>
+    <color name="text">#FAF9F5</color>
+    <color name="text_secondary">#9C9A92</color>
+    <color name="cream">#EDE3CF</color>
+    <color name="cream_pressed">#DCD2BE</color>
+    <color name="on_cream">#14120F</color>
+    <color name="bar">#4A4945</color>
+</resources>
